@@ -41,14 +41,14 @@ An independently developed senior project combining OCR, rule-based ingredient a
 ### Online Bookstore
 A full-stack bookstore website developed using React.js and Node.js.
 
-[View Repository](https://github.com/NourKomayha1/Web2-project)
+[View Repository](https://github.com/NourKomayha1/online-bookstore)
 
 ### Random Recipe Generator
 A mobile application that helps users discover recipes based on their selected food category.
 
 **Technologies:** Flutter, Dart
 
-[View Repository](https://github.com/NourKomayha1/recipe_generator)
+[View Repository](https://github.com/NourKomayha1/random-recipe-generator)
 
 ## Let's Connect
 
